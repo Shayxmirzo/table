@@ -12,18 +12,18 @@
   <div id="modalContent" class="max-w-[500px] w-full bg-[white] rounded-[40px] p-5 border">
     <h1 class="py-5 text-[#001F3F] text-left text-[30px] font-bold">Add student</h1>
     <form id="formModal" class="w-full gap-4 flex flex-col " action="">
-      <input required class="border text-[#001F3F] border-blue-400 h-[50px] px-5 w-full rounded-[10px]" type="text" placeholder="Fullname">
-      <input required class="border text-[#001F3F] border-blue-400 h-[50px] px-5 w-full rounded-[10px]" type="number" placeholder="Age">
-      <select class="text-[#001F3F]  w-full h-[50px] rounded-[10px] border border-blue-400" name="" id="">
+      <input required id="sname" class="border text-[#001F3F] border-blue-400 h-[50px] px-5 w-full rounded-[10px]" type="text" placeholder="Fullname">
+      <input id="sage" required class="border text-[#001F3F] border-blue-400 h-[50px] px-5 w-full rounded-[10px]" type="number" placeholder="Age">
+      <select  class="text-[#001F3F]  w-full h-[50px] rounded-[10px] border border-blue-400" name="" id="Ssubjects">
         <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="MATH">MATH</option>
         <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="IT">IT</option>
-        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="RU">Russian</option>
-        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="ENG">English</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="Russian">Russian</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="English">English</option>
     </select>
     <label for="works" class="flex text-[#001F3F] text-[20px] items-center gap-2">
         <input id="works" class="border text-[#001F3F] border-blue-400 h-[46px] w-[46px] rounded-[10px] px-5" type="checkbox">Works?
     </label>
-    <button class="w-full h-[50px] text-[white] font-bold text-[20px] bg-[#2563EB] rounded-[10px] hover:bg-[#1D4ED8]">Add student</button>
+    <button id="modalBtn" class="w-full h-[50px] text-[white] font-bold text-[20px] bg-[#2563EB] rounded-[10px] hover:bg-[#1D4ED8]">Add student</button>
     </form>
   </div>
 </div>
@@ -31,13 +31,14 @@
        <div class="container mx-auto flex items-center justify-between">
         <div class="flex items-center max-w-[800px] w-full">
             <div class="max-w-[400px] w-full h-[50px] border-2 border-blue-900  ">
-        <input class="w-full text-[#93C5FD] font-bold text-[18px] border-blue-900 h-full bg-black placeholder:text-[#93C5FD] font-bold text-[18px]" type="text" placeholder="Search students...">
+        <input id="search" class="w-full text-[#93C5FD] font-bold text-[18px] border-blue-900 h-full bg-black placeholder:text-[#93C5FD] font-bold text-[18px]" type="text" placeholder="Search students...">
     </div>  
-    <select class="max-w-[310px] bg-black text-[#93C5FD] font-bold text-[18px] w-full h-[50px] border-2 border-blue-400" name="" id="">
-        <option class="w-full border-blue-200 text-[#93C5FD] font-bold text-[18px] h-full bg-black" value="MATH">MATH</option>
-        <option class="w-full border-blue-200 text-[#93C5FD] font-bold text-[18px] h-full bg-black" value="IT">IT</option>
-        <option class="w-full border-blue-200 text-[#93C5FD] font-bold text-[18px] h-full bg-black" value="RU">Russian</option>
-        <option class="w-full border-blue-200 text-[#93C5FD] font-bold text-[18px] h-full bg-black" value="ENG">English</option>
+    <select class="max-w-[310px] bg-black text-[#93C5FD] font-bold text-[18px] w-full h-[50px] border-2 border-blue-400" name="" id="subjectsfilter">
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="All">All</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="MATH">MATH</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="IT">IT</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="Russian">Russian</option>
+        <option class="w-full border-blue-200 text-[#93C5FD]  h-full rounded-[10px]" value="English">English</option>
     </select>
         </div>
   
